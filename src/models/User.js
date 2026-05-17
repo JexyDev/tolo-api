@@ -27,7 +27,11 @@ const User = db.define('User', {
     role: {
         type: DataTypes.ENUM('konsumen','merchant','admin'),
         defaultValue:'konsumen', //Defaultnya sebagai pembeli/pencari toko
-    },
+    }, 
+    saldo: {
+        type: DataTypes.INTEGER,
+        defaultValue: 100000, // Tes Saldo awal Rp.100.000 gratis wkwkwkwk admin berarti unlimited duit yak
+    }
 }, {
     timestamps:true // Otomatis membuat kolom createdAt & updatedAt
 });
